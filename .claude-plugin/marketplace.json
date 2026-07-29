@@ -1,5 +1,6 @@
 {
   "name": "obsidian-skills",
+  "description": "Agent Skills for creating, editing, and researching in Obsidian vaults.",
   "owner": {
     "name": "Steph Ango",
     "url": "https://stephango.com/"
@@ -8,8 +9,8 @@
     {
       "name": "obsidian",
       "source": "./",
-      "description": "Claude Skills for Obsidian",
-      "version": "1.0.1"
+      "description": "Agent Skills for Obsidian, including Markdown, Bases, Canvas, CLI, web extraction, and public X research with Xquik.",
+      "version": "1.1.0"
     }
   ]
 }
